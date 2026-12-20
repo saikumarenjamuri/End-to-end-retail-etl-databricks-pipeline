@@ -1,4 +1,3 @@
-# End-to-end-retail-etl-databricks-pipeline
 # End-to-End Azure Retail Data Engineering Pipeline
 
 An industry-ready, end-to-end Azure Data Engineering project implementing the **Medallion Architecture** (Bronze, Silver, Gold) using **Azure SQL Database**, **Azure Data Factory (ADF)**, **Azure Data Lake Storage Gen2 (ADLS Gen2)**, **Azure Databricks**, and **Power BI**.
